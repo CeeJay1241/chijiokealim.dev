@@ -72,6 +72,14 @@ const PROJECTS = [
     github: "https://github.com/CeeJay1241/Movie-Recomendation-System",
   },
   {
+    title: "Rate-Limited API Gateway",
+    subtitle: "Backend Infrastructure Service",
+    description:
+      "Production-grade API gateway with sliding window rate limiting powered by Redis sorted sets. Features tiered API key management (free/paid), request proxying, per-key analytics, and JWT-secured account endpoints. Processes rate checks in O(1) time per request using atomic Redis pipelines.",
+    tags: ["Python", "FastAPI", "PostgreSQL", "Redis"],
+    github: "https://github.com/CeeJay1241/api-gateway",
+  },
+  {
     title: "Applied AI System",
     subtitle: "RAG + Agentic Tool-Use Pipeline",
     description:
@@ -156,6 +164,7 @@ const SKILLS = {
   ],
   Infrastructure: [
     "PostgreSQL",
+    "Redis",
     "Prisma",
     "Supabase",
     "Railway",
