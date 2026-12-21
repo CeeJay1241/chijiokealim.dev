@@ -72,6 +72,12 @@ const PROJECTS = [
     github: "https://github.com/CeeJay1241/Movie-Recomendation-System",
   },
   {
+  title: "Tab Project Manager",
+  description: "Chrome extension for grouping open tabs into named projects. Save a project's tabs, close them, and restore them later. Supports drag-and-drop reordering, auto-grouping by domain, and keyboard shortcuts. Published on the Chrome Web Store.",
+  tags: ["JavaScript", "Chrome Extension", "Manifest V3"],
+  link: "https://chromewebstore.google.com/detail/tab-project-manager/adclapgeimhjnkpcodlknjheffalapfi",
+  },
+  {
     title: "Rate-Limited API Gateway",
     subtitle: "Backend Infrastructure Service",
     description:
