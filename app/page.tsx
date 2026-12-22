@@ -80,6 +80,15 @@ const PROJECTS = [
     github: "https://github.com/CeeJay1241/tab-project-manager",
   },
   {
+    title: "ghwatch",
+    subtitle: "PyPI CLI Tool",
+    description:
+      "Terminal dashboard for monitoring GitHub Actions workflow runs. Features live polling with Rich, status filtering, run drill-down into jobs and steps, and multi-repo support via YAML config. Published on PyPI.",
+    tags: ["Python", "Click", "Rich", "httpx", "PyPI"],
+    href: "https://pypi.org/project/ghwatch/",
+    github: "https://github.com/CeeJay1241/ghwatch",
+  },
+  {
     title: "Rate-Limited API Gateway",
     subtitle: "Backend Infrastructure Service",
     description:
